@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/mastanvalinagurvali/leetcode/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/mastanvalinagurvali/leetcode/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/mastanvalinagurvali/leetcode/tree/master/0198-house-robber) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/mastanvalinagurvali/leetcode/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Backtracking
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/mastanvalinagurvali/leetcode/tree/master/0060-permutation-sequence) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 ## Recursion
 |  |
 | ------- |
@@ -68,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/mastanvalinagurvali/leetcode/tree/master/4052-cyclically-shift-rows-and-columns) |
+## Number Theory
+|  |
+| ------- |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 <!---LeetCode Topics End-->
