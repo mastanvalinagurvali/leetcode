@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/mastanvalinagurvali/leetcode/tree/master/0060-permutation-sequence) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 ## Recursion
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/mastanvalinagurvali/leetcode/tree/master/0037-sudoku-solver) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Matrix
 |  |
 | ------- |
@@ -74,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
