@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/mastanvalinagurvali/leetcode/tree/master/0090-subsets-ii) |
+| [1680-concatenation-of-consecutive-binary-numbers](https://github.com/mastanvalinagurvali/leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 ## Algorithm X
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0060-permutation-sequence](https://github.com/mastanvalinagurvali/leetcode/tree/master/0060-permutation-sequence) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1680-concatenation-of-consecutive-binary-numbers](https://github.com/mastanvalinagurvali/leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 ## Recursion
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1680-concatenation-of-consecutive-binary-numbers](https://github.com/mastanvalinagurvali/leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/mastanvalinagurvali/leetcode/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Number Theory
 |  |
