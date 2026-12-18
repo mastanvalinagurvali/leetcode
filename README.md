@@ -83,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mastanvalinagurvali/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/mastanvalinagurvali/leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
